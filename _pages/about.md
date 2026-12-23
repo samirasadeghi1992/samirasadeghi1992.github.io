@@ -60,7 +60,7 @@ latest_posts:
 
 Hello, I am Samira Sadeghi, a Public Health graduate with a background in Health Education and Promotion and over nine years of professional experience as a health educator.
 
-My academic and research interests include Health Promotion, Behavioral Science, Epidemiology, and Digital Health. I am particularly interested in theory-based interventions, behavior change models, and the application of digital technologies and educational strategies to improve health outcomes.
+My academic and research interests include Health Promotion, Behavioral Science, Epidemiology, and Digital Health. I am particularly interested in theory-based interventions, behavior change models (especially the Theory of Planned Behavior), and the application of digital technologies and educational strategies to improve health outcomes.
 
 I am passionate about evidence-based research, disease prevention, and developing innovative approaches to promoting healthy lifestyles and improving population health.
 
