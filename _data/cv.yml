@@ -6,7 +6,7 @@
     - name: Date of Birth
       value: 30th April 1992
     - name: Languages
-      value: English (Doulingo Score 120), Persian
+      value: English (TOEFL Score: 100, 5/6), Persian
 
 - title: Education
   type: time_table
@@ -56,17 +56,13 @@
   contents:
     - title: Programming
       items:
-        - Stata 
         - SPSS
-        - R
+        - R 
     - title: Software
       items:
-        - Eximious Soft Banner Maker • 
+        - Eximious Soft Banner Maker 
         - Canva
-        - Adobe Spar
-        - Video Editor
-        - Adobe Illustrator
-        - VideoPad 
+        - Video Editing 
         - Adobe Photoshop
 
 
@@ -78,31 +74,28 @@
     - Top student (honor student) among MSc students in Health Education and Health Promotion.
     - The best poster at poster design contest for Smoke Free College Webinar.
     - Participation in holding an international webinar on Literacy, Health and Education in Persian-speaking Countries, and received an honorary certificate.
-    - Ranked 5 among 1331 participants in “Master of Science in Health Education and Health Promotion national entrance exam.
+    - Ranked 5 among 1331 participants in “Master of Science in Health Education and Health Promotion national entrance exam”.
     - Top 5% students among Bachelor of Science students in Public Health, Kermanshah University of Medical Sciences.
 - title: Selected Publication
   type: nested_list
   contents:
-    - title: Physical activity promotion in schools using theoretically designed mobile phone application.
-    - title: Factors affecting the intention to perform physical activity_A theory based research.
-    - title: Innovative approaches to reducingmedical errors_the role of storytelling, gamification, motion graphics and educational videos.
-    - title: Evaluating the potential for adverse events in healthcare centers through an advocacy approach (Persian).
-    - title: Factors affecting the intention to perform physical activity_A theory based research.
+    - title: Physical activity promotion in schools using theoretically designed mobile phone application (Published article).
+    - title: Factors affecting the intention to perform physical activity_A theory based research (Published article).
+    - title: Innovative approaches to reducingmedical errors_the role of storytelling, gamification, motion graphics and educational videos (Under publishe article).
+    - title: Evaluating the potential for adverse events in healthcare centers through an advocacy approach (Published book in Persian).
 
 
 - title: Academic Interests
   type: nested_list
   contents:
-    - title: Health education and promotion
-    - title: Motivation
-    - title: Physical activity
-    - title: Psychology of exercise
+    - title: Health education
+    - title: Epidemiology
+    - title: Digital health
+    - title: Behavior change
     - title: Public health
     - title: Population health 
-    - title: Digital health
-    - title: Mobile health
-    - title: Health psychology
-    - title: Health behavior
+    - title: Mental health
+    - title: Health promotion
     - title: Exercise
 - title: Other Interests
   type: list
